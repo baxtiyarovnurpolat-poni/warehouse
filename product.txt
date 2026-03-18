@@ -1,0 +1,2 @@
+phone,winter,2, 50.0, 18.03.2026, texnology
+tv,spring,2, 400.0, 18.03.2026, texnology
